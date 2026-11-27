@@ -5,9 +5,9 @@
  
 | Software | Version |
 |---|---|
-| PostgreSQL | <<run `psql --version`>> |
-| Python | 3.8 (any 3.8+ works) |
-| Flask / SQLAlchemy / psycopg2-binary / gunicorn | <<see `requirements.txt`; run `pip freeze` for exact versions>> |
+| PostgreSQL | 12.22 |
+| Python | 3.8 |
+| Flask / SQLAlchemy / psycopg2-binary / gunicorn | Flask>=3.0 SQLAlchemy>=2.0 psycopg2-binary>=2.9 gunicorn>=21.2 |
  
 Install the dependencies with `pip install -r requirements.txt`.
  
