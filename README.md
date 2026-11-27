@@ -100,8 +100,7 @@ All writes use one transaction per operation (`engine.begin()`); failures roll b
 - Deleting a session unschedules its papers (`session_id` becomes NULL) rather than deleting them.
 - Deleting a user, reviewer, track, or author that is still referenced is rejected (RESTRICT) rather than cascaded.
 - File locations are stored as text; no files are uploaded. No authentication is used.
-- Sample data are fictional. **Substitutions:** <<describe your seed differences from the assignment text, e.g. "user 1 is Daniyar Kassymov (used instead of Arman Armanov in task 3.1); user 2 is Madina Tolegenova (instead of Amina Aminova in task 4.1); conference 1 is in Almaty (instead of Astana) so both branches of task 3.2 and the empty-session deletion in 4.2 are exercised">>.
-- No material changes to the Assignment 1 model other than those above.
+- Sample data are fictional.
 ## 9. Query parameter values (Part 2)
  
 | Task | Parameter values |
@@ -131,5 +130,5 @@ All writes use one transaction per operation (`engine.begin()`); failures roll b
 Other CRUD: create and edit a user with author and reviewer profiles; add, edit, and delete paper versions, keywords, and authors; create, edit, and delete sessions.
  
 ## 11. Incomplete or non-working requirements
- None
+ No incomplete or non-working requirements.
  
