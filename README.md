@@ -1,8 +1,6 @@
-# CSCI 341 Assignment 3: Research Conference and Paper Review Management System
+# CSCI 341 Assignment 3
  
-**Team:** <<Name 1 (ID)>>, <<Name 2 (ID)>>, <<Name 3 (ID)>>
-**Deployed application:** <<URL>> (also in `links.txt`)  |  **Video:** <<Google Drive link>> (also in `links.txt`)
- 
+**Team:** Zhanserik Kaniyev
 ## 1. Software versions
  
 | Software | Version |
@@ -42,8 +40,8 @@ python3 db.py reset                                      # drops everything, rec
  
 **Part 2** (executes tasks 1 to 8; each mutation runs in a transaction that is rolled back, so every task sees the original seed data):
 ```bash
-python3 part2_queries.py            # prints task numbers, SQL, bound parameters, results
-python3 part2_queries.py --quiet    # same, without echoing schema.sql and seed.sql
+python3 queries.py            # prints task numbers, SQL, bound parameters, results
+python3 queries.py --quiet    # same, without echoing schema.sql and seed.sql
 ```
  
 **Part 3** (locally):
@@ -133,6 +131,5 @@ All writes use one transaction per operation (`engine.begin()`); failures roll b
 Other CRUD: create and edit a user with author and reviewer profiles; add, edit, and delete paper versions, keywords, and authors; create, edit, and delete sessions.
  
 ## 11. Incomplete or non-working requirements
- 
-<<None known. Edit this line if anything does not work.>>
+ None
  
